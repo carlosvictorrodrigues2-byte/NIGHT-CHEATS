@@ -1,0 +1,19 @@
+NIGHT CHEATS — projeto Android inicial
+
+O que está incluído:
+- Painel HTML empacotado dentro de um aplicativo Android (WebView).
+- Ponte JavaScript/Kotlin para abrir o Free Fire ou Free Fire MAX instalado.
+- Abertura pelo PackageManager.getLaunchIntentForPackage(), sem link de Play Store.
+- Consulta de visibilidade dos pacotes declarada no AndroidManifest.xml.
+
+Como gerar o APK:
+1. Extraia o ZIP.
+2. Abra a pasta NIGHT_CHEATS_Android no Android Studio.
+3. Aguarde a sincronização do Gradle e instale o Android SDK Platform 35 se solicitado.
+4. Use Build > Build APK(s).
+5. O APK de depuração ficará em app/build/outputs/apk/debug/app-debug.apk.
+
+Observações:
+- Este é um projeto Android inicial, não um APK já compilado.
+- O painel é uma interface de configurações; seus toggles não alteram a mira nem modificam o Free Fire.
+- Os botões de jogo apenas iniciam o aplicativo oficial se ele estiver instalado.
